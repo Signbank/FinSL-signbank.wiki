@@ -43,4 +43,4 @@ Choose Linguistic Type (the one you just added).
 
 
 ## 6. Do your normal annotations, a list of Glosses from the ECV appear.
-If you want to add a gloss outside of this vocabulary, hold shift and doubleclick, ELAN lets you to type a new name.
+If you want to add a gloss outside of this vocabulary, *hold shift and doubleclick*, ELAN lets you to type a new name.
