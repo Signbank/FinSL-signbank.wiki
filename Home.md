@@ -1,4 +1,4 @@
-# Welcome to Signbank-fi wiki
+# Welcome to FinSL-signbank wiki
 
 ## Introduction ##
 
@@ -25,7 +25,7 @@ The wiki itself is actually a git repository, which means you can clone it, edit
 Go ahead and try:
 
 ```
-$ git clone https://heilniem@bitbucket.org/heilniem/signbank-fi.git/wiki
+$ git clone https://github.com/Signbank/FinSL-signbank.wiki.git
 ```
 
 Wiki pages are normal files, with the .md extension. You can edit them locally, as well as creating new ones.
