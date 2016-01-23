@@ -10,7 +10,7 @@ If you want to start using Signbank too, it would be nice if you let us at [Sign
 ## Quick links ##
 * **[Requirements](Requirements)**
 * **[Installation instructions](Install)**
-* **[Developer documentation](devdocs/Index)**
+* **[Developer documentation](Index)**
 * **[ELAN externally controlled vocabulary](ELAN_externally_controlled_vocabulary)**
 * **[Translations](Translations)**
 * **[Adding videos to *static* pages](Page_videos)**
