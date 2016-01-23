@@ -6,7 +6,7 @@
 * [python](https://docs.python.org/2/) version 2.7 (with latest update)
 * [ffmpeg](https://www.ffmpeg.org/)
 * [MySQL](http://dev.mysql.com/doc/refman/5.5/en/) version 5.5 (Signbank-fi is running on this)
-    * postgreSQL should work aswell, but Signbank-fi is not tested with it.
+    * postgreSQL should work aswell, but FinSL-signbank is not tested with it.
 * [git](https://git-scm.com/doc) for version control
 * Linux-based server is recommended for best compatibility
 
