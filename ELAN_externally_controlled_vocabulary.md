@@ -17,7 +17,7 @@ In ELAN's topmost 'toolbar'
 
 ## 3. A window appears asking for an URL
 
-![ecv-2.png](https://bitbucket.org/repo/LjLRMk/images/2025438351-ecv-2.png)
+![ecv-2.png](img/ecv-2.png)
 
 *Enter the URL for the Signbank XML ecv export.* You can find the URL on the infopage in Signbank. If you can't see that page, you have to ask the admin or someone else for the link.
 
