@@ -12,7 +12,7 @@ In ELAN's topmost 'toolbar'
 
 ## 2. In the window, click External CV
 
-![ecv-1.png](https://bitbucket.org/repo/LjLRMk/images/816687136-ecv-1.png)
+![ecv-1.png](img/ecv-1.png)
 
 
 ## 3. A window appears asking for an URL
@@ -26,7 +26,7 @@ Once you have inserted the link, click *'close'* on the 'Edit controlled vocabul
 
 ## 4. After that: Click: Type -> Add new linguistic type... (Ctrl-Shift-T)
 
-![ecv-3.png](https://bitbucket.org/repo/LjLRMk/images/1182059584-ecv-3.png)
+![ecv-3.png](img/ecv-3.png)
 
 Enter a Type Name for this linguistic type
 
@@ -35,7 +35,7 @@ In Use Controlled Vocabulary, choose the external controlled vocabulary you just
 
 ## 5. Click: Tier -> Add New Tier (Ctrl-T)
 
-![ecv-4.png](https://bitbucket.org/repo/LjLRMk/images/3347021028-ecv-4.png)
+![ecv-4.png](img/ecv-4.png)
 
 Enter Tier Name
 
