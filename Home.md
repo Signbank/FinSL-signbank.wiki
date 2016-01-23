@@ -1,4 +1,4 @@
-# Welcome to Signbank-fi wiki
+# Welcome to FinSL-signbank wiki
 
 ## Introduction ##
 
