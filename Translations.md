@@ -31,7 +31,7 @@ Editing them for different languages is easy enough, you simply write the same p
 
 All the different languages will have their own django_summernote editor like this:
 
-![edit_static_pages.png](https://bitbucket.org/repo/LjLRMk/images/933440928-edit_static_pages.png)
+![edit_static_pages.png](img/edit_static_pages.png)
 
 ## Translating dynamic pages (or Translating the application) ##
 Once you have added languages into simply run (in your python virtual environment) [https://docs.djangoproject.com/en/1.8/ref/django-admin/#makemessages](https://docs.djangoproject.com/en/1.8/ref/django-admin/#makemessages):
