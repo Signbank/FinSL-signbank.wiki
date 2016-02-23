@@ -114,22 +114,24 @@ DATABASES = {
 
 ```
 
-Then install MySQL-python with pip when your virtual environment is activated
+Then install MySQL-python with pip when your virtual environment is activated.
+
 `
 $ pip install MySQL-python
 `
-On RHEL and CentOS you might need additional packages, if the pip installing of MySQL-python is not working, you might try to install mariadb-devel:
+
+On RHEL and CentOS you might need additional packages, if the pip installing of MySQL-python is not working, you might try to install mariadb-devel. For debian based distributions the package name might be different.
+
 `
 $ sudo yum install mariadb-devel
 ` 
+
 It might be required that you install MySQL-python again with pip. Remove it and install it again without using the cache.
+
 `
 $ pip uninstall MySQL-python
 $ pip install MySQL-python --no-cache
 `
-
-
-
 
 Change these settings in settings/base.py according to your needs
 ```
