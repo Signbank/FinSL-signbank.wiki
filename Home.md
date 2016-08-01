@@ -6,6 +6,8 @@ FinSL-signbank is a sign language database that is used to store *Sign language*
 
 If you want to start using Signbank, it would be nice if you let us at [Sign Language Center at the University of Jyväskylä][vkk-english] know. We can probably answer some of your questions too.
 
+The admin of this repository is @henrinie
+
 ## Quick links
 * **[Requirements](Requirements)**
 * **[Installation instructions](Install)**
