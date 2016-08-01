@@ -183,11 +183,11 @@ $ python signbank-fi/bin/develop.py runserver 80.12.16.10:8000 # Change the port
 
 ### Setting the symbolic links
 
-Signbank-fi uses symbolic links to determine some paths, for example where to store the videos. Remember that these are linux-style symbolic links and might not work on Windows based machines.
+FinSL-signbank uses symbolic links to determine some paths, for example where to store the videos. Remember that these are linux-style symbolic links and might not work on Windows based machines.
 
 It is an easy way to manage the directories outside of the configs and code.
 
-These are the symbolic links Signbank-fi has:
+These are the symbolic links FinSL-signbank uses:
 
 **~~ffmpeg~~**
 
@@ -218,15 +218,15 @@ $ ln -sf /path/to/sourcefile symlink_name
 $ ln -sfn /path/to/sourcedir/ symlink_name
 ```
 
-### Configuring Signbank-fi to work with Apache and mod_wsgi
+### Configuring FinSL-signbank to work with Apache and mod_wsgi
 
 This process can differ between linux distributions. Take a look at [django documentation](https://docs.djangoproject.com/en/1.8/howto/deployment/wsgi/)
 
-You can read about the settings in [django documentation](https://docs.djangoproject.com/en/1.8/howto/deployment/wsgi/), like mentioned earlier. These settings work with CentOS7 and apache httpd 2.4. The location of the configurations vary between linux distributions. It is important to note that you should definitely store signbank-fi and django files outside of the path your webserver serves to the web (f.ex. /var/www/), I suggest that you store the files inside your /home/ folder. This way you avoid the risk of your settings, code and files being accessible from the web. Your wsgi.py file should be located at signbank-fi/signbank/wsgi.py.
+You can read about the settings in [django documentation](https://docs.djangoproject.com/en/1.8/howto/deployment/wsgi/), like mentioned earlier. These settings work with CentOS7 and apache httpd 2.4. The location of the configurations vary between linux distributions. It is important to note that you should definitely store FinSL-signbank and django files outside of the path your webserver serves to the web (f.ex. /var/www/), I suggest that you store the files inside your /home/ folder. This way you avoid the risk of your settings, code and files being accessible from the web. Your wsgi.py file should be located at signbank-fi/signbank/wsgi.py.
 
 ```bash
 #/etc/httpd/conf/httpd.conf
-# These lines set the WSGI directories for Signbank-fi and django
+# These lines set the WSGI directories for FinSL-signbank and django
 WSGIScriptAlias / /path/to/signbank-fi/signbank/wsgi.py
 WSGIDaemonProcess signbank-fi python-path=/path/to/signbank-fi:/path/to/python-virtual-environment/lib/python2.7/site-packages
 WSGIProcessGroup signbank-fi
