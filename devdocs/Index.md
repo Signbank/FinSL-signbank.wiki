@@ -8,7 +8,7 @@ It holds the dictionary information of Signs/Glosses, everything that directly h
 
 **~~Simple diagram of dictionary's entity relationships~~**
 
-**NOTE: This diagram is a little bit out of date after Datasets being introduced in the application. The language classes in this diagram don't match the current implementation.
+**NOTE: This diagram is a little bit out of date after Datasets being introduced in the application. The language classes in this diagram don't match the current implementation.**
 
 ![dictionary-diagram](img/signbank-dictionary-diagram-2016-02-23.png)
 
