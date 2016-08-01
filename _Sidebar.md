@@ -1,8 +1,8 @@
 # FinSL-signbank wiki
 
 * [[Home]]
-* [Installation](Install)
-* [Signbank-ELAN](ELAN_externally_controlled_vocabulary)
-* [Developers](Index)
 * [Tutorials](Tutorials)
+* [Installation](Install)
+* [Signbank-ELAN](ELAN)
+* [Developers](Index)
 * [Translating the interface](Translations)
