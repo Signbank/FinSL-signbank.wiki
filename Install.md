@@ -12,8 +12,10 @@ $ cd my_project_folder
 $ virtualenv -p /usr/bin/python2.7 venv
 $ source venv/bin/activate
 ```
-If you need to deactivate the environment write: deactivate
-
+If you need to deactivate the environment write:
+```bash
+$ deactivate
+```
 Install required apps
 ```bash
 $ pip install -r /path/to/requirements.txt
@@ -48,15 +50,17 @@ ALLOWED_HOSTS = ['yourhost.here.com']
 WSGI_FILE = '/path/to/signbank-fi/signbank/wsgi.py' # This will matter when you want to use a web server
 ```
 
-Rename settings/secret_settings.py.template
+Rename settings/settings_secret.py.template
 
 ```bash
-$ mv settings/secret_settings.py.template settings/secret_settings.py
+$ mv settings/settings_secret.py.template settings/settings_secret.py
 ```
 
-Edit settings/secret_settings.py
+Edit settings/settings_secret.py
 
 ```python
+# settings/settings_secret.py
+
 # Make SECRET_KEY unique and do not share it with anyone
 # You may use characters available in ASCII and you can also [generate a random one](http://www.miniwebtool.com/django-secret-key-generator/))
 SECRET_KEY = 'yoursecretkey!"#¤%&/()=?'
