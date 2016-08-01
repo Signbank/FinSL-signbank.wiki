@@ -1,14 +1,12 @@
 # Installation instructions #
 
 Clone the repository to your machine
-```
-#!bash
+```bash
 $ git clone https://heilniem@bitbucket.org/heilniem/signbank-fi.git
 ```
 
 Create a [virtual environment](http://docs.python-guide.org/en/latest/dev/virtualenvs/)
-```
-#!bash
+```bash
 $ pip install virtualenv
 $ cd my_project_folder
 $ virtualenv -p /usr/bin/python2.7 venv
@@ -17,15 +15,13 @@ $ source venv/bin/activate
 If you need to deactivate the environment write: deactivate
 
 Install required apps
-```
-#!bash
+```bash
 $ pip install -r /path/to/requirements.txt
 Example: $ pip install -r signbank-fi/requirements.txt
 ```
 
 Edit settings files in signbank-fi/signbank/settings/ and change the paths in
-```
-#!python
+```python
 # settings/base.py
 LOCALE_PATHS = (
     '/path/to/signbank-fi/locale',
@@ -33,8 +29,7 @@ LOCALE_PATHS = (
 MEDIA_ROOT = '/path/to/signbank-fi/media'
 ```
 
-```
-#!python
+```python
 # settings/development.py
 LOGGING = { ...
 ...
@@ -48,15 +43,13 @@ WSGI_FILE = '/path/to/signbank-fi/signbank/wsgi.py' # This will matter when you 
 
 Rename settings/secret_settings.py.template
 
-```
-#!bash
+```bash
 $ mv settings/secret_settings.py.template settings/secret_settings.py
 ```
 
 Edit settings/secret_settings.py
 
-```
-#!python
+```python
 # Make SECRET_KEY unique and do not share it with anyone
 # You may use characters available in ASCII and you can also [generate a random one](http://www.miniwebtool.com/django-secret-key-generator/))
 SECRET_KEY = 'yoursecretkey!"#¤%&/()=?'
@@ -74,8 +67,7 @@ DATABASES = {
 
 When you are ready to switch to [MySQL](https://docs.djangoproject.com/en/1.8/ref/databases/#mysql-notes) (find other manuals for [PostgreSQL](https://docs.djangoproject.com/en/1.8/ref/databases/#postgresql-notes)), create my.cnf for your MySQL credentials
 
-```
-#!bash
+```bash
 [client]
 database = yourdatabasename
 user = yourusername
@@ -86,8 +78,7 @@ default-character-set = utf8 # This is pretty much required with django
 ```
 After done with my.cnf settings, make sure that the file is not accessible by anyone else than you
 
-```
-#!bash
+```bash
 $ chmod 600 my.cnf
 
 # If you have problems with access by apache:
@@ -96,12 +87,8 @@ $ chmod 640 my.cnf
 $ sudo usermod -a -G your_username apache
 ```
 
-
-
-
 Edit settings/secret_settings.py
-```
-#!python
+```python
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.mysql',
@@ -116,26 +103,25 @@ DATABASES = {
 
 Then install MySQL-python with pip when your virtual environment is activated.
 
-`
+```bash
 $ pip install MySQL-python
-`
+```
 
 On RHEL and CentOS you might need additional packages, if the pip installing of MySQL-python is not working, you might try to install mariadb-devel. For debian based distributions the package name might be different.
 
-`
+```bash
 $ sudo yum install mariadb-devel
-` 
+```
 
 It might be required that you install MySQL-python again with pip. Remove it and install it again without using the cache.
 
-`
+```bash
 $ pip uninstall MySQL-python
 $ pip install MySQL-python --no-cache
-`
+```
 
 Change these settings in settings/base.py according to your needs
-```
-#!python
+```python
 # settings/base.py
 LANGUAGE_NAME = "FinSL" # Sign language name
 COUNTRY_NAME = "Finland"
@@ -157,9 +143,7 @@ Download it from [https://www.ffmpeg.org/download.html](https://www.ffmpeg.org/d
 * Red Hat/CentOS: yum install ffmpeg
 
 After installing ffmpeg, you need to point the 'ffmpeg' symbolic link to the right location
-```
-#!bash
-
+```bash
 $ ln -sfn /path/to/ffmpeg-folder/ffmpeg /path/to/signbank/ffmpeg
 ```
 ### Database migration ###
@@ -167,14 +151,12 @@ Once we have handled all the settings, we can migrate the database.
 
 Make sure you are in your environment
 
-```
-#!bash
+```bash
 $ source /path/to/venv/bin/activate
 ```
 
 Then migrate
-```
-#!bash
+```bash
 $ python signbank-fi/bin/develop.py migrate
 ```
 
@@ -183,8 +165,7 @@ $ python signbank-fi/bin/develop.py migrate
 
 Run djangos test/development server to see if it works
 
-```
-#!bash
+```bash
 # Run locally, only accessible from the machine you are running signbank with
 $ python signbank-fi/bin/develop.py runserver localhost:8000
 
@@ -223,8 +204,7 @@ Sets the directory where to store videos
 
 To change the symbolic links
 
-```
-#!bash
+```bash
 # For files
 $ ln -sf /path/to/sourcefile symlink_name
 # For directories
@@ -236,8 +216,7 @@ This process can differ between linux distributions. Take a look at [django docu
 
 You can read about the settings in [django documentation](https://docs.djangoproject.com/en/1.8/howto/deployment/wsgi/), like mentioned earlier. These settings work with CentOS7 and apache httpd 2.4. The location of the configurations vary between linux distributions. It is important to note that you should definitely store signbank-fi and django files outside of the path your webserver serves to the web (f.ex. /var/www/), I suggest that you store the files inside your /home/ folder. This way you avoid the risk of your settings, code and files being accessible from the web. Your wsgi.py file should be located at signbank-fi/signbank/wsgi.py.
 
-```
-#!bash
+```bash
 #/etc/httpd/conf/httpd.conf
 # These lines set the WSGI directories for Signbank-fi and django
 WSGIScriptAlias / /path/to/signbank-fi/signbank/wsgi.py
@@ -264,8 +243,6 @@ Alias /media /path/to/signbank-fi/media
 <Directory /path/to/signbank-fi/media>
   Require all granted
 </Directory>
-
-
 ```
 
 **Apache envvars**
@@ -274,13 +251,7 @@ For example in CentOS Apache seemed to run on LANG=C by default.
 To avoid problems with non-ascii characters, 
 add these values to your web server evnvvars (in CentOS /etc/sysconfig/httpd):
 
-```
-#!bash
-
+```bash
 LANG='en_US.UTF-8'
 LC_ALL='en_US.UTF-8'
-
 ```
-
-
-
