@@ -13,10 +13,10 @@ It holds the dictionary information of Signs/Glosses, everything that directly h
 ![dictionary-diagram](img/signbank-dictionary-diagram-2016-02-23.png)
 
 ### Feedback
-Stores different types of feedback.
+Stores different types of feedback. *To be redone.*
 ### Pages
 Static pages that are editable on the website.
 ### Registration
-Collects registration information.
+Collects registration information. *To be soon removed from FinSL-signbank.*
 ### Video
-Video storing.
+Handles the video storage.
