@@ -22,7 +22,7 @@ Example: $ pip install -r signbank-fi/requirements.txt
 
 Edit settings files in signbank-fi/signbank/settings/ and change the paths in
 ```python
-# settings/base.py
+# settings/production.py & settings/development.py
 LOCALE_PATHS = (
     '/path/to/signbank-fi/locale',
 )
@@ -37,8 +37,15 @@ LOGGING = { ...
 ...
 }
 DATABASE_NAME = '/path/you/want/signbank.db' # Incase you are using SQlite
-WSGI_FILE = '/path/to/signbank-fi/signbank/wsgi.py' # This will matter when you want to use a web server
+```
 
+```python
+# settings/production.py
+
+# IMPORTANT: The hostname that this signbank runs on, this prevents HTTP Host header attacks
+ALLOWED_HOSTS = ['yourhost.here.com']
+
+WSGI_FILE = '/path/to/signbank-fi/signbank/wsgi.py' # This will matter when you want to use a web server
 ```
 
 Rename settings/secret_settings.py.template
@@ -123,15 +130,13 @@ $ pip install MySQL-python --no-cache
 Change these settings in settings/base.py according to your needs
 ```python
 # settings/base.py
-LANGUAGE_NAME = "FinSL" # Sign language name
-COUNTRY_NAME = "Finland"
 TIME_ZONE = 'Europe/Helsinki'
 LANGUAGE_CODE = 'fi' # examples: 'en-us', 'de', 'se'
 
 # Enter the desired languages under this setting. These languages can be translated in the app.
 LANGUAGES = (
-    ('fi', 'Finnish'),
-    ('en', 'English'),
+    ('fi', _('Finnish')),
+    ('en', _('English')),
 )
 ```
 
