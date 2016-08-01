@@ -140,7 +140,7 @@ LANGUAGES = (
 )
 ```
 
-~~### Install ffmpeg ###~~
+### ~~Install ffmpeg~~
 
 **NOTE: ffmpeg is not needed currently**
 
