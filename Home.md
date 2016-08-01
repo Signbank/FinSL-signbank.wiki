@@ -1,13 +1,12 @@
 # Welcome to FinSL-signbank wiki
 
-## Introduction ##
+## About
 
-Signbank-fi is a sign language database that is used to store Glosses and detailed information about them.
-Signbank-fi is intented to be used by researchers of Finnish Sign language.
+FinSL-signbank is a sign language database that is used to store *Sign language* Gloss data with videos. It is developed based on the requirements of researchers of Finnish Sign language. The aim is to make the sign language annotation process more efficient.
 
-If you want to start using Signbank too, it would be nice if you let us at [Sign Language Center at the University of Jyväskylä](http://viittomakielenkeskus.jyu.fi/inenglish.html) know. We can probably answer some of your questions too.
+If you want to start using Signbank, it would be nice if you let us at [Sign Language Center at the University of Jyväskylä][vkk-english] know. We can probably answer some of your questions too.
 
-## Quick links ##
+## Quick links
 * **[Requirements](Requirements)**
 * **[Installation instructions](Install)**
 * **[Developer documentation](Index)**
@@ -29,3 +28,5 @@ $ git clone https://github.com/Signbank/FinSL-signbank.wiki.git
 ```
 
 Wiki pages are normal files, with the .md extension. You can edit them locally, as well as creating new ones.
+
+[vkk-english]: http://viittomakielenkeskus.jyu.fi/inenglish.html
