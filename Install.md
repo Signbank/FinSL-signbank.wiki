@@ -91,12 +91,8 @@ After done with my.cnf settings, make sure that the file is not accessible by an
 
 ```bash
 $ chmod 600 my.cnf
-
-# If you have problems with access by apache:
-$ chmod 640 my.cnf
-# And add apache to your usegroup
-$ sudo usermod -a -G your_username apache
 ```
+If you have problems with access by apache, place your my.cnf in a place where it can be accessed, or play with the user rights in the current location.
 
 Edit settings/secret_settings.py
 ```python
@@ -144,7 +140,9 @@ LANGUAGES = (
 )
 ```
 
-### Install ffmpeg ###
+~~### Install ffmpeg ###~~
+
+**NOTE: ffmpeg is not needed currently**
 
 Download it from [https://www.ffmpeg.org/download.html](https://www.ffmpeg.org/download.html) or install from your repositories:
 
