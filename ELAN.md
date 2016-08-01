@@ -10,4 +10,4 @@ To be able to do annotations with a different language (in English for example),
 
     Options -> Language for multilingual content
 
-After you have chosen your preferred language (**make sure it exists in the ecv**), you will have to reload the file in ELAN by closing the window and reopening the file. **Remember to save whatever work you have done before!**
+After you have chosen your preferred language (**make sure it exists in the ecv**), you will have to reload the file in ELAN by closing the window and reopening the file. **Remember to save your work before closing!**
