@@ -1,6 +1,6 @@
 # How to make translations #
 
-Translating Signbank-fi to other languages is made pretty easy, follow these instructions to master the whole process.
+Translating FinSL-signbank to other languages is made pretty easy, follow these instructions to master the whole process.
 
 ## Adding languages to Signbank ##
 
