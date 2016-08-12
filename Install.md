@@ -2,7 +2,7 @@
 
 Clone the repository to your machine
 ```bash
-$ git clone https://heilniem@bitbucket.org/heilniem/signbank-fi.git
+$ git clone https://github.com/Signbank/FinSL-signbank.git
 ```
 
 Create a [virtual environment](http://docs.python-guide.org/en/latest/dev/virtualenvs/)
