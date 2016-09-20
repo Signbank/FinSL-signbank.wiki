@@ -75,8 +75,42 @@ DATABASES = {
 }
 
 ```
+## Databases
+We kindly recommend using PostgreSQL with FinSL-signbank, because django-framework is optimized to run on PostgreSQL. We have used MySQL in the past, but at least in our case we started to experience some problems with migrations.
 
-When you are ready to switch to [MySQL](https://docs.djangoproject.com/en/1.8/ref/databases/#mysql-notes) (find other manuals for [PostgreSQL](https://docs.djangoproject.com/en/1.8/ref/databases/#postgresql-notes)), create my.cnf for your MySQL credentials
+### PostgreSQL
+When you are ready to switch to a database server, [PostgreSQL](https://docs.djangoproject.com/en/1.8/ref/databases/#postgresql-notes) is our recommendation.
+
+In your postgresql.conf make sure you have the following:
+```
+client_encoding = 'UTF8'
+default_transaction_isolation = 'read committed'
+timezone: 'UTC' # Because USE_TZ = True in FinSL-signbank
+```
+
+Edit settings/secret_settings.py
+```python
+DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.postgresql',
+        'NAME': 'mydatabase',
+        'USER': 'mydatabaseuser',
+        'PASSWORD': 'mypassword',
+        'HOST': '127.0.0.1',
+        'PORT': '5432',
+    }
+}
+
+```
+
+Then install psycopg2 with pip when your virtual environment is activated.
+
+```bash
+$ pip install psycopg2
+```
+
+### MySQL
+If your database of choice is [MySQL](https://docs.djangoproject.com/en/1.8/ref/databases/#mysql-notes), create my.cnf for your MySQL credentials
 
 ```bash
 [client]
@@ -126,6 +160,10 @@ It might be required that you install MySQL-python again with pip. Remove it and
 $ pip uninstall MySQL-python
 $ pip install MySQL-python --no-cache
 ```
+
+---
+
+## Other settings
 
 Change these settings in settings/base.py according to your needs
 ```python
