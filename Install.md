@@ -219,43 +219,6 @@ $ python signbank-fi/bin/develop.py runserver 80.12.16.10:8000 # Change the port
 
 ```
 
-### Setting the symbolic links
-
-FinSL-signbank uses symbolic links to determine some paths, for example where to store the videos. Remember that these are linux-style symbolic links and might not work on Windows based machines.
-
-It is an easy way to manage the directories outside of the configs and code.
-
-These are the symbolic links FinSL-signbank uses:
-
-**~~ffmpeg~~**
-
-Sets a symbolic link to the ffmpeg executable (video conversion).
-
-**media/admin**
-
-Sets a link to your virtual environments djangos admin-pages' static files (css and javascript).
-
-**media/django_summernote**
-
-Summernote static files directory.
-
-**media/glossvideo/**
-
-Sets the directory where to store *Gloss videos*.
-
-**media/pagesvideo/**
-
-The directory where to store videos added to the site (static pages).
-
-To change the symbolic links
-
-```bash
-# For files
-$ ln -sf /path/to/sourcefile symlink_name
-# For directories
-$ ln -sfn /path/to/sourcedir/ symlink_name
-```
-
 ### Configuring FinSL-signbank to work with Apache and mod_wsgi
 
 This process can differ between linux distributions. Take a look at [django documentation](https://docs.djangoproject.com/en/1.8/howto/deployment/wsgi/)
