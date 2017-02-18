@@ -28,6 +28,11 @@ _Last updated on 17th Feb_
 - Linux + Chrome 56.0.2924.87 **requires https**
 - Linux + Opera 43.0.2442.806 **requires https**??
 
+_Mobile_
+
+- Android + Firefox 50.1.0
+- Android + Chrome 55.0.2883.91
+
 **Not working:**
 
 - Mac + Safari 10.0.03
@@ -48,6 +53,11 @@ _Last updated on 17th Feb_
 - Linux + Firefox 45.7.0, 51.0.1
 - Linux + Chome 56.0.2924.87
 - Linux + Opera 43.0.2442.806
+
+_Mobile_
+
+- Android + Firefox 50.1.0
+- Android + Chrome 55.0.2883.91
 
 **Not working:**
 
