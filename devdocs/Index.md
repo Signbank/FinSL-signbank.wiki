@@ -3,8 +3,8 @@
 ## FinSL-signbank's apps
 
 ### Dictionary
-Dictionary has the most critical information of FinSL-signbank.
-It holds the dictionary information of Signs/Glosses, everything that directly has something to do with the Glosses can be found inside the dictionary application.
+Dictionary is the main application of FinSL-signbank.
+It holds the information about Glosses, everything that directly has something to do with the Glosses can be found in the dictionary application.
 
 **~~Simple diagram of dictionary's entity relationships~~**
 
@@ -13,10 +13,7 @@ It holds the dictionary information of Signs/Glosses, everything that directly h
 ![dictionary-diagram](img/signbank-dictionary-diagram-2016-02-23.png)
 
 ### Feedback
-Stores different types of feedback. *To be redone.*
-### Pages
-Static pages that are editable on the website.
-### Registration
-Collects registration information. *To be soon removed from FinSL-signbank.*
+**This application in the current form is not being used.** It will either get redone, ditched or we might use auslan's signbank-feedback once it is done.
+
 ### Video
-Handles the video storage.
+Handles the video storage. There are plans to replace this with _signbank-video_
