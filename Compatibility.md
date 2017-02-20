@@ -36,7 +36,7 @@ _Mobile_
 **Not working:**
 
 - Mac + Safari 10.0.03
-- Mac + Chrome 49.0.2623.112 **was https used?**
+- Mac + Chrome 49.0.2623.112
 - Windows + Internet Explorer 11.0.9600.18537(?)
 - Windows7 + IE 11.0.9600.17843
 
