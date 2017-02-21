@@ -23,6 +23,9 @@ _Last updated on 17th Feb_
 - Windows7 + Firefox 51.0.1
 - Windows7 + Chrome 56.0.2924.87 **requires https**
 - Windows7 + Opera 43.0 **requires https**
+- Windows10 + Firefox 45.6.0
+- Windows10 + Chrome 56.0.2924.87
+- Windows10 + Edge 38.14393.0.0 **recording might work, webm/vp8 did not**
 - Mac + Firefox
 - Linux + Firefox 45.7.0, 51.0.1
 - Linux + Chrome 56.0.2924.87 **requires https**
@@ -37,7 +40,7 @@ _Mobile_
 
 - Mac + Safari 10.0.03
 - Mac + Chrome 49.0.2623.112
-- Windows + Internet Explorer 11.0.9600.18537(?)
+- Windows7 + Internet Explorer 11.0.9600.18537(?)
 - Windows7 + IE 11.0.9600.17843
 
 ---
@@ -48,6 +51,8 @@ _Mobile_
 - Windows7 + Chrome 56.0.2924.87
 - Windows7 + Opera 43.0
 - Windows7 + IE 11.0.9600.17843 **with WebM Video for Microsoft Internet Explorer 9+**
+- Windows10 + Firefox 45.6.0
+- Windows10 + Chrome 56.0.2924.87
 - Mac + Firefox
 - Mac + Chrome 49.0.2623.112
 - Linux + Firefox 45.7.0, 51.0.1
@@ -62,15 +67,14 @@ _Mobile_
 **Not working:**
 
 - Windows7 + IE 11.0.9600.17843 **without webm video download**
-- Windows + Internet Explorer 11.0.9600.18537(?)
+- Windows7 + Internet Explorer 11.0.9600.18537(?)
+- Windows10 + Edge 38.14393.0.0
 - Mac + Safari 10.0.03
 
 ---
 
 **Tests are still needed for:**
 
-- Windows10 + Edge
-- Mac + Chrome (to verify @juzza81 test) **with HTTPS**
-- Mac + Safari **with HTTPS**
+- Windows10 + Edge (to verify results)
 
 ---
