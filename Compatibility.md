@@ -10,7 +10,7 @@ The feature is built on [https://github.com/muaz-khan/RecordRTC](https://github.
 
 **This is a list of working operating system + web browser combinations for this feature, according to our own tests.** This list is not intended to be kept up to date, we hope that the support for this becomes better in the future by the efforts of web browser development.
 
-_Last updated on 17th Feb_
+_Last updated on 21th Feb_
 
 - Chrome and Opera **require HTTPS** for getUserMedia()
 - To get webm/vp8 videos to work in Internet Explorer, download https://tools.google.com/dlpage/webmmf/
