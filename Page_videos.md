@@ -1,11 +1,7 @@
 # Adding videos to *static* pages #
 
-It is possible to add and upload videos for specific *static* pages.
+It is possible to add links to videos.
 
-### When you edit a page, at the bottom of the page there is a **Page videos** part, where you can upload videos. ###
-
-![pagevideos.png](img/pagevideos.png)
-
-### To add the video to the page, copy the url of the uploaded file and paste it using the **Video** button in the text editor. ###
+### To add a video to the page, copy the url of the uploaded file and paste it using the **Video** button in the text editor. ###
 
 ![summernote_addvideo.png](img/summernote_addvideo.png)
