@@ -10,12 +10,14 @@ Go to django-admin and create a group and select a descriptive name for it, for 
 
 **2. Add the created Group to Datasets object permissions list**
 
-In django-admin select a Dataset and view its information.
-Then click 'Object permissions' in the upper right corner:
+* In django-admin select a Dataset and view its information.
+* Then click 'Object permissions' in the upper right corner:
 ![](img/dataset-object_permissions.png)
 
-Write the Groups name into the field 'Group' and press 'Manage Groups':
+* Write the Groups name into the field 'Group' and press 'Manage Groups':
 ![](img/dataset-object_permissions2.png)
 
+* Select permission 'View dataset' press the right arrow to move it to the rightmost box, then click save.
+![](img/dataset-object_permissions3.png)
 
 **3. Add all the users that should have access to this Lexicon into the Group created**
