@@ -2,7 +2,7 @@
 
 For a user to be able to access a Lexicon, the user needs to be added into a Group that has access to the desired Lexicon.
 
-We use django-guardian to manager object level permissions: [https://github.com/django-guardian/django-guardian](https://github.com/django-guardian/django-guardian)
+We use django-guardian to manage object level permissions: [https://github.com/django-guardian/django-guardian](https://github.com/django-guardian/django-guardian)
 
 It is recommended to create a Group for each Dataset (=Lexicon). To allow a Group to access a Dataset, it is required that the group is listed in the desired Datasets **object permissions**. All of this can be done in django's admin pages.
 
