@@ -2,6 +2,8 @@
 
 These instructions are written in English and Finnish.
 
+* [Lexicon permissions](Lexicon_permissions)
+
 ## In English
 
 To create a new user account, the user should do the registration part and fill in his information. It is possible to add users from the admin panel, but we do not recommend that, because some information might be left out.
