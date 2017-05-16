@@ -25,3 +25,4 @@ Go to django-admin and create a group and select a descriptive name for it, for 
 
 **3. Add all the users that should have access to this Lexicon into the Group created**
 Go into the 'Users' page in django-admin, select a user and add the user into this group:
+![](img/dataset-object_permissions5.png)
