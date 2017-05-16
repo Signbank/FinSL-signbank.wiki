@@ -20,4 +20,7 @@ Go to django-admin and create a group and select a descriptive name for it, for 
 * Select permission 'View dataset' press the right arrow to move it to the rightmost box, then click save.
 ![](img/dataset-object_permissions3.png)
 
+* After this, if you return to the Datasets object permission page, you should see the Group added in there:
+![](img/dataset-object_permissions4.png)
+
 **3. Add all the users that should have access to this Lexicon into the Group created**
