@@ -1,0 +1,19 @@
+## How to control user permissions for Lexicons
+
+For a user to be able to access a Lexicon, the user needs to be added into a Group that has access to the desired Lexicon.
+
+It is recommended to create a Group for each Dataset (=Lexicon). To allow a Group to access a Dataset, it is required that the group is listed in the desired Datasets **object permissions**. All of this can be done in django's admin pages.
+
+**1. Create a Group**
+
+Go to django-admin and create a group and select a descriptive name for it, for example "Lexicon-Test".
+
+**2. Add the created Group to Datasets object permissions list**
+
+In django-admin select a Dataset and view its information.
+Then click 'Object permissions' in the upper right corner:
+![](img/dataset-object_permissions.png)
+
+
+
+**3. Add all the users that should have access to this Lexicon into the Group created**
