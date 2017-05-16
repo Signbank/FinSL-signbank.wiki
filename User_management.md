@@ -2,7 +2,7 @@
 
 These instructions are written in English and Finnish.
 
-* [Lexicon permissions](Lexicon_permissions)
+* [Lexicon permissions](Lexicon permissions)
 
 ## In English
 
