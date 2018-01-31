@@ -30,7 +30,8 @@ Edit settings files in FinSL-signbank/signbank/settings/ and change the paths in
 LOCALE_PATHS = (
     '/path/to/FinSL-signbank/locale',
 )
-MEDIA_ROOT = '/path/to/FinSL-signbank/media'
+STATIC_ROOT = '/path/to/FinSL-signbank/static' # For development only! Production dir needs to be server by web server.
+MEDIA_ROOT = '/path/to/FinSL-signbank/media' # For development only! Production dir needs to be server by web server.
 ```
 
 ```python
@@ -40,7 +41,6 @@ LOGGING = {
 'filename': '/path/you/want/debug.log'
 ...
 }
-DATABASE_NAME = '/path/you/want/signbank.db' # When using SQlite
 ```
 
 ```python
@@ -48,6 +48,9 @@ DATABASE_NAME = '/path/you/want/signbank.db' # When using SQlite
 
 # IMPORTANT: The hostname that this signbank runs on, this prevents HTTP Host header attacks
 ALLOWED_HOSTS = ['yourhost.here.com']
+
+STATIC_ROOT = '/path/to/static' # Served by the web server, e.g. /var/www/yourdomain/static
+MEDIA_ROOT = '/path/to/media' # Served by the web server, e.g. /var/www/yourdomain/media
 
 WSGI_FILE = '/path/to/FinSL-signbank/signbank/wsgi.py' # This will matter when you want to use a web server
 ```
@@ -109,6 +112,17 @@ Then install psycopg2 with pip when your virtual environment is activated.
 
 ```bash
 $ pip install psycopg2
+```
+### SQLite
+
+Edit the following lines in settings/secret_settings.py:
+```python
+DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.sqlite3',
+        'NAME': '/path/to/signbank.db',
+    }
+}
 ```
 
 ### MySQL
@@ -193,6 +207,38 @@ After installing ffmpeg, you need to point the 'ffmpeg' symbolic link to the rig
 ```bash
 $ ln -sfn /path/to/ffmpeg-folder/ffmpeg /path/to/signbank/ffmpeg
 ```
+
+### Setting up Django debug toolbar
+Using django debug toolbar is optional, but recommended as it is very useful for evaluating of the actual SQL queries for example.
+
+To install django debug toolbar (while your virtual environment is active):
+```bash
+$ pip install django-debug-toolbar
+```
+
+If you don't want to use django debug toolbar, remove or comment out the following lines in settings/development.py:
+```python
+if DEBUG:
+    # Setting up debug toolbar.
+    MIDDLEWARE.append('debug_toolbar.middleware.DebugToolbarMiddleware')
+    INSTALLED_APPS += ('debug_toolbar',)
+```
+
+and also remove or comment out the following lines in signbank/urls.py:
+```python
+if settings.DEBUG:
+    import debug_toolbar
+    from django.conf.urls.static import static
+    # Add debug_toolbar when DEBUG=True, also add static+media folders when in development.
+    # DEBUG should be False when in production!
+    urlpatterns += [
+        url(r'^__debug__/', include(debug_toolbar.urls)),
+    ] + static(settings.STATIC_URL, document_root=settings.STATIC_ROOT)\
+        + static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
+
+```
+
+
 ### Database migration
 Once we have handled all the settings, we can migrate the database.
 
