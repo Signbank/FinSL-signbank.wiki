@@ -1,44 +1,46 @@
 # Installation instructions #
+*Updated on January 31st 2018 by @henrinie*
 
-Clone the repository to your machine
+These instructions are meant for linux operating systems. For Windows or MacOS some parts might be relevant, look up python and django docs for further instructions for those operating systems.
+
+Clone the repository to your machine from GitHub:
 ```bash
 $ git clone https://github.com/Signbank/FinSL-signbank.git
 ```
 
-Create a [virtual environment](http://docs.python-guide.org/en/latest/dev/virtualenvs/)
+Create a [virtual environment in python3](https://docs.python.org/3/library/venv.html):
 ```bash
-$ pip install virtualenv
-$ cd my_project_folder
-$ virtualenv -p /usr/bin/python2.7 venv
+$ cd FinSL-signbank
+$ python3 -m venv venv
 $ source venv/bin/activate
 ```
 If you need to deactivate the environment write:
 ```bash
 $ deactivate
 ```
-Install required apps
+Install required python dependencies:
 ```bash
 $ pip install -r /path/to/requirements.txt
-Example: $ pip install -r signbank-fi/requirements.txt
+Example: $ pip install -r FinSL-signbank/requirements.txt
 ```
 
-Edit settings files in signbank-fi/signbank/settings/ and change the paths in
+Edit settings files in FinSL-signbank/signbank/settings/ and change the paths in:
 ```python
 # settings/production.py & settings/development.py
 LOCALE_PATHS = (
-    '/path/to/signbank-fi/locale',
+    '/path/to/FinSL-signbank/locale',
 )
-MEDIA_ROOT = '/path/to/signbank-fi/media'
+MEDIA_ROOT = '/path/to/FinSL-signbank/media'
 ```
 
 ```python
 # settings/development.py
-LOGGING = { ...
+LOGGING = {
 ...
 'filename': '/path/you/want/debug.log'
 ...
 }
-DATABASE_NAME = '/path/you/want/signbank.db' # Incase you are using SQlite
+DATABASE_NAME = '/path/you/want/signbank.db' # When using SQlite
 ```
 
 ```python
@@ -47,7 +49,7 @@ DATABASE_NAME = '/path/you/want/signbank.db' # Incase you are using SQlite
 # IMPORTANT: The hostname that this signbank runs on, this prevents HTTP Host header attacks
 ALLOWED_HOSTS = ['yourhost.here.com']
 
-WSGI_FILE = '/path/to/signbank-fi/signbank/wsgi.py' # This will matter when you want to use a web server
+WSGI_FILE = '/path/to/FinSL-signbank/signbank/wsgi.py' # This will matter when you want to use a web server
 ```
 
 Rename settings/settings_secret.py.template
@@ -79,7 +81,7 @@ DATABASES = {
 We kindly recommend using PostgreSQL with FinSL-signbank, because django-framework is optimized to run on PostgreSQL. We have used MySQL in the past, but at least in our case we started to experience some problems with migrations.
 
 ### PostgreSQL
-When you are ready to switch to a database server, [PostgreSQL](https://docs.djangoproject.com/en/1.8/ref/databases/#postgresql-notes) is our recommendation.
+When you are ready to switch to a database server, PostgreSQL is our recommendation, see django docs for more information about setting django up with PostgreSQL: [https://docs.djangoproject.com/en/2.0/ref/databases/#postgresql-notes](https://docs.djangoproject.com/en/2.0/ref/databases/#postgresql-notes).
 
 In your postgresql.conf make sure you have the following:
 ```
@@ -202,7 +204,7 @@ $ source /path/to/venv/bin/activate
 
 Then migrate
 ```bash
-$ python signbank-fi/bin/develop.py migrate
+$ python FinSL-signbank/bin/develop.py migrate
 ```
 
 *Note: In MySQL you might need to change the default collation, if the utf8_general_ci doesn't match your languages alphabetical order. You might need to do this to all the tables of the signbank app (not on the ones that begin with django_ or auth_).*
@@ -212,10 +214,10 @@ Run djangos test/development server to see if it works
 
 ```bash
 # Run locally, only accessible from the machine you are running signbank with
-$ python signbank-fi/bin/develop.py runserver localhost:8000
+$ python FinSL-signbank/bin/develop.py runserver localhost:8000
 
 # Or run in your network/internet by entering your IPaddress or your hostname
-$ python signbank-fi/bin/develop.py runserver 80.12.16.10:8000 # Change the port if needed
+$ python FinSL-signbank/bin/develop.py runserver 80.12.16.10:8000 # Change the port if needed
 
 ```
 
@@ -223,39 +225,43 @@ $ python signbank-fi/bin/develop.py runserver 80.12.16.10:8000 # Change the port
 
 This process can differ between linux distributions. Take a look at [django documentation](https://docs.djangoproject.com/en/1.8/howto/deployment/wsgi/)
 
-You can read about the settings in [django documentation](https://docs.djangoproject.com/en/1.8/howto/deployment/wsgi/), like mentioned earlier. These settings work with CentOS7 and apache httpd 2.4. The location of the configurations vary between linux distributions. It is important to note that you should definitely store FinSL-signbank and django files outside of the path your webserver serves to the web (f.ex. /var/www/), I suggest that you store the files inside your /home/ folder. This way you avoid the risk of your settings, code and files being accessible from the web. Your wsgi.py file should be located at signbank-fi/signbank/wsgi.py.
+You can read about the settings in [django documentation](https://docs.djangoproject.com/en/1.8/howto/deployment/wsgi/), like mentioned earlier. These settings work with CentOS7 and apache httpd 2.4. The location of the configurations vary between linux distributions. It is important to note that you should definitely store FinSL-signbank and django files outside of the path your webserver serves to the web (f.ex. /var/www/), I suggest that you store the files inside your /home/ folder. This way you avoid the risk of your settings, code and files being accessible from the web. Your wsgi.py file should be located at FinSL-signbank/signbank/wsgi.py.
 
 ```bash
 #/etc/httpd/conf/httpd.conf
 # These lines set the WSGI directories for FinSL-signbank and django
-WSGIScriptAlias / /path/to/signbank-fi/signbank/wsgi.py
-WSGIDaemonProcess signbank-fi python-path=/path/to/signbank-fi:/path/to/python-virtual-environment/lib/python2.7/site-packages
-WSGIProcessGroup signbank-fi
+WSGIScriptAlias / /path/to/FinSL-signbank/signbank/wsgi.py
+WSGIDaemonProcess FinSL-signbank python-path=/path/to/FinSL-signbank:/path/to/FinSL-signbank/venv/lib/python3.x/site-packages
+WSGIProcessGroup FinSL-signbank
 
-<Directory /path/to/signbank-fi/signbank>
-  Options +FollowSymLinks -ExecCGI
-<Files wsgi.py>
-  Require all granted
-</Files>
+<Directory /path/to/FinSL-signbank/signbank>
+    SetEnvIfNoCase Host your\.domain\.com VALID_HOST
+    Require env VALID_HOST
+    Options +FollowSymLinks -ExecCGI
+    <Files wsgi.py>
+        Require env VALID_HOST
+    </Files>
 </Directory>
 
 # Creates alias for /media as /static
-Alias /static /path/to/signbank-fi/media
-# Sets robots.txt to be accessible at /robots.txt
-Alias /robots.txt /path/to/signbank-fi/media/robots.txt
-# Sets favicon.ico to be accessible at /favicon.ico
-Alias /favicon.ico /path/to/signbank-fi/favicon.ico
+# This will be the directory where static files are collected to, the web server should serve them not django.
+Alias /static /path/to/static # For example /var/www/yourdomain/static , 
+# Sets robots.txt to be accessible at /robots.txt, you need to create the robots.txt file to suit your needs
+Alias /robots.txt /path/to/static/robots.txt
+# Sets favicon.ico to be accessible at /favicon.ico, you need to create a favicon
+Alias /favicon.ico /path/to/FinSL-signbank/favicon.ico
 
 # Create alias for /media/ directory
-Alias /media /path/to/signbank-fi/media
+Alias /media /path/to/media # For example /var/www/yourdomain/media
 # Gives access to /media directory
-<Directory /path/to/signbank-fi/media>
-  Require all granted
+<Directory /path/to/media>
+    SetEnvIfNoCase Host your\.domain\.com VALID_HOST
+    Require env VALID_HOST
 </Directory>
 ```
 
 ### Apache envvars
-If you are running Signbank with apache (or proably any web server), make sure it is running on the right locale.
+If you are running Signbank with apache (or probably any web server), make sure it is running on the right locale.
 For example in CentOS Apache seemed to run on LANG=C by default.
 To avoid problems with non-ascii characters, 
 add these values to your web server evnvvars (in CentOS /etc/sysconfig/httpd):
@@ -264,3 +270,7 @@ add these values to your web server evnvvars (in CentOS /etc/sysconfig/httpd):
 LANG='en_US.UTF-8'
 LC_ALL='en_US.UTF-8'
 ```
+
+### HTTPS
+It is strongly recommended that you run your production server with HTTPS. For this take a look at the HTTPS specific settings in the settings files. Have a look at the django docs: [https://docs.djangoproject.com/en/2.0/topics/security/#ssl-https](https://docs.djangoproject.com/en/2.0/topics/security/#ssl-https)
+And also configure your domain properly for HTTPS. If you need free certificates check out LetsEncrypt at [https://letsencrypt.org/](https://letsencrypt.org/).
