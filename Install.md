@@ -247,10 +247,19 @@ Make sure you are in your environment
 ```bash
 $ source /path/to/venv/bin/activate
 ```
+First create migrations for django flatpages app to add translation fields with django-modeltranslation:
+```bash
+$ python FinSL-signbank/bin/develop.py makemigrations
+```
 
-Then migrate
+Then migrate:
 ```bash
 $ python FinSL-signbank/bin/develop.py migrate
+```
+
+Load fixture for flatpages:
+```bash
+$ python FinSL-signbank/bin/develop.py loaddata flatpages_initial_data
 ```
 
 *Note: In MySQL you might need to change the default collation, if the utf8_general_ci doesn't match your languages alphabetical order. You might need to do this to all the tables of the signbank app (not on the ones that begin with django_ or auth_).*
