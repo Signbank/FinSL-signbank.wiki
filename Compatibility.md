@@ -14,7 +14,7 @@ _Last updated on 21th Feb 2017_
 
 - Chrome and Opera **require HTTPS** for getUserMedia()
 - To get webm/vp8 videos to work in Internet Explorer, download https://tools.google.com/dlpage/webmmf/
-- To get webm/vp8 videos to work in Safari, download http://perian.org/ **not tested yet**
+- ~To get webm/vp8 videos to work in Safari, download http://perian.org/~ **Perian project has been abandoned**, one could give it a try if desperate.
 
 ---
 
