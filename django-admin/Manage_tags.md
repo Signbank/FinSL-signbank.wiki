@@ -17,3 +17,7 @@
     - If you mess it up, refresh the page WITHOUT pressing save.
 - When all the desired tags are selected, press Save.
 ![django-admin_allowedtags_change.png](img/django-admin_allowedtags_change.png)
+
+### Why doesn't my Tag show in the tag selection list?
+
+- You might not have selected the desired tag for the correct Content Type in Allowed Tags. Only the tags that are selected in Allowed Tags are shown in tag add/change lists.
