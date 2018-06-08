@@ -9,13 +9,11 @@ If you want to start using Signbank, it would be nice if you let us at [Sign Lan
 The admin of this repository is [@henrinie](https://github.com/henrinie)
 
 ## Quick links
-* **[Requirements](Requirements)**
-* **[Installation instructions](Install)**
-* **[Developer documentation](Index)**
-* **[ELAN externally controlled vocabulary](ELAN_externally_controlled_vocabulary)**
-* **[Translations](Translations)**
-* **[Adding videos to *static* pages](Page_videos)**
-* **[Locking Gloss from editing](Locking_gloss)**
+- **[Tutorials](Tutorials)**
+- **[Software requirements](Requirements)**
+- **[Installation instructions](Install)**
+- **[ELAN externally controlled vocabulary](ELAN_externally_controlled_vocabulary)**
+- **[Translations](Translations)**
 
 ## Wiki features
 
