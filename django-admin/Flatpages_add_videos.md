@@ -5,7 +5,7 @@ See **[Edit and create Flatpages](Flatpages)** for instructions.
 
 ## The recommended way
 
-In the page editor for the desired language, enter the code editor by pressing the button that looks like **</>**
+In the page editor for the desired language, enter the code editor by pressing the button that looks like `</>`
 ![django-admin_flatpages_add_video.png](img/django-admin_flatpages_add_video.png)
 Use this HTML-code as a template for adding a video:
 ```
