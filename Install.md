@@ -1,4 +1,11 @@
-# Installation instructions #
+# Installation instructions 
+
+---
+
+# **This page is not kept up to date!** You can find the up to date installation instructions on: https://finsl-signbank.readthedocs.io
+
+---
+
 *Updated on January 31st 2018 by @henrinie*
 
 These instructions are meant for linux operating systems. For Windows or MacOS some parts might be relevant, look up python and django docs for further instructions for those operating systems.
