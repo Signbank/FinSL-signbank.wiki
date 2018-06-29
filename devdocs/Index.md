@@ -1,5 +1,7 @@
 # Developer documentation #
 
+You can find our technical documentation at https://finsl-signbank.readthedocs.io
+
 ## HTTPS
 
 It is recommended that you run FinSL-signbank with **HTTPS only**, with one exception: **You need to server externally controlled vocabularies for ELAN with HTTP!**
