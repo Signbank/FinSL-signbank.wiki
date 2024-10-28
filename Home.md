@@ -2,7 +2,7 @@
 
 ## About
 
-FinSL-signbank is a sign language database that is used to store *Sign language* Gloss data with videos. It is developed based on the requirements of researchers of Finnish Sign language. The aim is to make the sign language annotation process more efficient.
+FinSL-signbank is a sign language database that is used to store *Sign language* Gloss data with videos. It is developed based on the requirements of researchers of Finnish Sign language and Finland-Swedish Sign Language. The aim is to make the sign language annotation process more efficient.
 
 If you want to start using Signbank, it would be nice if you let us at [Sign Language Center at the University of Jyväskylä][vkk-english] know. We can probably answer some of your questions too.
 
